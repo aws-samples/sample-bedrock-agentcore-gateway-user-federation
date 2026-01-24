@@ -13,6 +13,14 @@ repository: aws-samples/sample-bedrock-agentcore-gateway-user-federation
 theme: just-the-docs
 color_scheme: light
 
+# Responsive layout
+ga_tracking: false
+nav_external_links_new_tab: true
+
+# Custom SASS for responsive design
+sass:
+  style: compressed
+
 # Plugins
 plugins:
   - jekyll-seo-tag
