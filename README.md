@@ -1,13 +1,18 @@
-# Three-Tier Chat Application
+# Amazon Bedrock AgentCore Gateway User Federation
 
-A cloud-native, AI-powered chat application with Okta SSO authentication and AWS Bedrock AgentCore integration.
+[![GitHub](https://img.shields.io/badge/github-aws--samples-blue.svg?style=flat&logo=github)](https://github.com/aws-samples/sample-bedrock-agentcore-gateway-user-federation)
+[![License](https://img.shields.io/badge/license-MIT--0-brightgreen)](LICENSE)
+[![AWS](https://img.shields.io/badge/AWS-Bedrock%20AgentCore-orange?logo=amazon-aws)](https://aws.amazon.com/bedrock/)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://aws-samples.github.io/sample-bedrock-agentcore-gateway-user-federation/)
 
-| | |
-|---|---|
-| **Project Type** | Proof of Concept / Development |
-| **Architecture** | Three-tier with AgentCore AI agent |
-| **Authentication** | Okta SSO with JWT tokens |
-| **Status** | POC-ready, secure for development |
+Expose OAuth 2.0-secured APIs as MCP tools for AI agents while preserving user authentication context using Amazon Bedrock AgentCore Gateway Interceptors.
+
+## Key Features
+
+- **USER_FEDERATION pattern** - JWT propagation through the entire request chain
+- **Three-layer JWT validation** - Runtime, Gateway, and API Gateway
+- **Gateway Interceptor** - Authorization header injection to downstream APIs
+- **CUSTOM_JWT authorizer** - Works with any OIDC provider (Okta, Auth0, Azure AD, Amazon Cognito)
 
 ---
 
@@ -16,7 +21,7 @@ A cloud-native, AI-powered chat application with Okta SSO authentication and AWS
 ```bash
 # 1. Clone repository
 git clone https://github.com/aws-samples/sample-bedrock-agentcore-gateway-user-federation.git
-cd three-tier-chat-app
+cd sample-bedrock-agentcore-gateway-user-federation
 
 # 2. Configure environment (see docs/SETUP.md)
 cp frontend/.env.example frontend/.env
