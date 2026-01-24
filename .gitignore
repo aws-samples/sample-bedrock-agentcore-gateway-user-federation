@@ -1,0 +1,116 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+.okta.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# React
+/frontend/build
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# AgentCore
+.bedrock_agentcore.yaml
+.bedrock_agentcore/
+agent/package/
+
+# Lambda deployment packages
+secured-api/package/
+backend/package/
+lambda-package/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# AWS
+.aws-sam/
+
+# Deployment
+*.zip
+deployment-info.txt
+deployment.log
+*.pid
+
+# Secrets & Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials
+okta.yaml
+
+# Claude IDE
+.claude/
+
+# HTML test files with tokens
+show-token.html
+get-id-token.html
+test-*.html
+
+# Backup & Old Files
+*_OLD.md
+*_BACKUP.md
+
+# Deployment Summaries (instance-specific, do not commit)
+deployment-summary.md
+DEPLOYMENT_COMPLETE.md
+DEPLOYMENT_INFO.md
+CLOUDFRONT_DEPLOYED.md
+CORRECT_URL.md
+FINAL_PRODUCTION_URL.md
+LIVE_URLS.md
+START_HERE.md
+QUICK_START.md
+OKTA_CONFIGURATION_SUMMARY.md
+OKTA_UPDATE_GUIDE.md
+okta-quick-commands.sh
+SECURITY_CODE_REVIEW.md
+SECURITY_FIXES_APPLIED.md
+
+# Blog draft files (not for commit)
+docs/blog-secured-mcp-tools.md
+docs/architecture-diagram.drawio
+docs/architecture-diagram.png

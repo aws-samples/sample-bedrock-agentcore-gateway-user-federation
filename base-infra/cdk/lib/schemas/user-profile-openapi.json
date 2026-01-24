@@ -1,0 +1,218 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "User Profile API",
+    "version": "2.0.0",
+    "description": "API for retrieving user profile information with granular and comprehensive options"
+  },
+  "paths": {
+    "/api/user/complete": {
+      "get": {
+        "operationId": "getUserProfileComplete",
+        "summary": "Get complete user profile",
+        "description": "Retrieves all user data including personal info, conversations, and food preferences. Use this for general questions about the user.",
+        "responses": {
+          "200": {
+            "description": "Complete user profile data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CompleteProfile"
+                }
+              }
+            }
+          },
+          "401": { "description": "Unauthorized" },
+          "404": { "description": "User not found" },
+          "500": { "description": "Internal server error" }
+        }
+      }
+    },
+    "/api/user/profile": {
+      "get": {
+        "operationId": "getUserBasicInfo",
+        "summary": "Get basic user information",
+        "description": "Retrieves basic user info: name, email, date of birth, timezone, account type. Use this for identity or account questions.",
+        "responses": {
+          "200": {
+            "description": "Basic user information",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BasicProfile"
+                }
+              }
+            }
+          },
+          "401": { "description": "Unauthorized" },
+          "404": { "description": "User not found" },
+          "500": { "description": "Internal server error" }
+        }
+      }
+    },
+    "/api/user/conversations": {
+      "get": {
+        "operationId": "getUserConversations",
+        "summary": "Get user conversation history",
+        "description": "Retrieves the user's recent conversation history. Use this for questions about past interactions.",
+        "responses": {
+          "200": {
+            "description": "User conversation history",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Conversations"
+                }
+              }
+            }
+          },
+          "401": { "description": "Unauthorized" },
+          "500": { "description": "Internal server error" }
+        }
+      }
+    },
+    "/api/user/food-preferences": {
+      "get": {
+        "operationId": "getUserFoodPreferences",
+        "summary": "Get user food preferences",
+        "description": "Retrieves the user's food preferences by season. Use this for food or dining related questions.",
+        "parameters": [
+          {
+            "name": "season",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["spring", "summer", "fall", "winter"] },
+            "description": "Filter preferences by season (optional, defaults to current season)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "User food preferences",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FoodPreferences"
+                }
+              }
+            }
+          },
+          "401": { "description": "Unauthorized" },
+          "500": { "description": "Internal server error" }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "operationId": "healthCheck",
+        "summary": "Health check endpoint",
+        "description": "Returns the health status of the API",
+        "responses": {
+          "200": {
+            "description": "Service is healthy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": { "type": "string" },
+                    "service": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CompleteProfile": {
+        "type": "object",
+        "properties": {
+          "success": { "type": "boolean" },
+          "data": {
+            "type": "object",
+            "properties": {
+              "personal_info": { "$ref": "#/components/schemas/PersonalInfo" },
+              "account_info": { "$ref": "#/components/schemas/AccountInfo" },
+              "recent_conversations": { "type": "array", "items": { "$ref": "#/components/schemas/Conversation" } },
+              "food_preferences": { "$ref": "#/components/schemas/FoodPreferenceData" }
+            }
+          }
+        }
+      },
+      "BasicProfile": {
+        "type": "object",
+        "properties": {
+          "success": { "type": "boolean" },
+          "data": {
+            "type": "object",
+            "properties": {
+              "user_id": { "type": "string" },
+              "email": { "type": "string" },
+              "name": { "type": "string" },
+              "date_of_birth": { "type": "string" },
+              "timezone": { "type": "string" },
+              "account_type": { "type": "string" }
+            }
+          }
+        }
+      },
+      "PersonalInfo": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "date_of_birth": { "type": "string" },
+          "timezone": { "type": "string" }
+        }
+      },
+      "AccountInfo": {
+        "type": "object",
+        "properties": {
+          "account_type": { "type": "string" },
+          "member_since": { "type": "string" }
+        }
+      },
+      "Conversations": {
+        "type": "object",
+        "properties": {
+          "success": { "type": "boolean" },
+          "data": {
+            "type": "object",
+            "properties": {
+              "conversations": { "type": "array", "items": { "$ref": "#/components/schemas/Conversation" } },
+              "count": { "type": "integer" }
+            }
+          }
+        }
+      },
+      "Conversation": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "timestamp": { "type": "string" },
+          "topic": { "type": "string" },
+          "summary": { "type": "string" },
+          "message_count": { "type": "integer" }
+        }
+      },
+      "FoodPreferences": {
+        "type": "object",
+        "properties": {
+          "success": { "type": "boolean" },
+          "data": { "$ref": "#/components/schemas/FoodPreferenceData" },
+          "current_season": { "type": "string" }
+        }
+      },
+      "FoodPreferenceData": {
+        "type": "object",
+        "properties": {
+          "season": { "type": "string" },
+          "preferences": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# Dockerfile for building Lambda deployment package
+# Ensures dependencies are compiled for Amazon Linux x86_64
+
+FROM --platform=linux/amd64 python:3.11-slim
+
+WORKDIR /build
+
+# Copy requirements
+COPY requirements.txt .
+
+# Install dependencies to /build/package
+RUN pip install --no-cache-dir -r requirements.txt -t package/
+
+# Copy source code
+COPY src/*.py package/
+
+# Set output directory
+WORKDIR /build/package
+
+CMD ["echo", "Build complete. Copy from /build/package"]
