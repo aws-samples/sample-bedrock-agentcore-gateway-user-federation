@@ -10,12 +10,11 @@ url: "https://aws-samples.github.io"
 repository: aws-samples/sample-bedrock-agentcore-gateway-user-federation
 
 # Theme - Just the Docs for left navigation
-remote_theme: just-the-docs/just-the-docs@v0.10.1
+theme: just-the-docs
 color_scheme: light
 
 # Plugins
 plugins:
-  - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-relative-links
