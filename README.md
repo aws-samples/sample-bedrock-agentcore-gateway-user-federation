@@ -2,8 +2,15 @@
 
 [![GitHub](https://img.shields.io/badge/github-aws--samples-blue.svg?style=flat&logo=github)](https://github.com/aws-samples/sample-bedrock-agentcore-gateway-user-federation)
 [![License](https://img.shields.io/badge/license-MIT--0-brightgreen)](LICENSE)
-[![AWS](https://img.shields.io/badge/AWS-Bedrock%20AgentCore-orange?logo=amazon-aws)](https://aws.amazon.com/bedrock/)
 [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://aws-samples.github.io/sample-bedrock-agentcore-gateway-user-federation/)
+
+[![AWS](https://img.shields.io/badge/AWS-Bedrock%20AgentCore-orange?logo=amazon-aws)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is.html)
+[![Strands Agents](https://img.shields.io/badge/Strands-Agents-purple)](https://github.com/strands-agents/strands-agents)
+[![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green)](https://modelcontextprotocol.io/)
+
+[![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-AWS%20CDK-blue?logo=typescript&logoColor=white)](https://aws.amazon.com/cdk/)
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 
 Expose OAuth 2.0-secured APIs as MCP tools for AI agents while preserving user authentication context using Amazon Bedrock AgentCore Gateway Interceptors.
 
