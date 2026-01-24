@@ -19,8 +19,8 @@ Get the three-tier chat application running locally in minutes.
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
-cd three-tier-chat-app
+git clone https://github.com/aws-samples/sample-bedrock-agentcore-gateway-user-federation.git
+cd sample-bedrock-agentcore-gateway-user-federation
 ```
 
 ### 2. Configure Environment Variables
