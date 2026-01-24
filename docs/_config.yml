@@ -1,0 +1,18 @@
+title: Amazon Bedrock AgentCore Gateway User Federation
+description: Expose OAuth 2.0-secured APIs as MCP tools for AI agents while preserving user authentication context
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+# Navigation
+nav:
+  - title: Home
+    url: /
+  - title: Architecture
+    url: /ARCHITECTURE
+  - title: Setup
+    url: /SETUP
+  - title: Deployment
+    url: /DEPLOYMENT
+  - title: Security
+    url: /SECURITY
