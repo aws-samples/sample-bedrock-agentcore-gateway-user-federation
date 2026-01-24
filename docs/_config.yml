@@ -34,11 +34,13 @@ aux_links:
 
 aux_links_new_tab: true
 
-# Footer
+# Footer - custom content only, no theme attribution needed (MIT license)
 footer_content: >-
   Copyright &copy; Amazon.com, Inc. or its affiliates. All Rights Reserved.
-  <br>
   Licensed under the <a href="https://github.com/aws-samples/sample-bedrock-agentcore-gateway-user-federation/blob/main/LICENSE">MIT-0 License</a>.
+
+# Disable default "Built with Just the Docs" footer
+gh_edit_link: false
 
 # Back to top link
 back_to_top: true
