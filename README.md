@@ -7,6 +7,8 @@
 [![AWS](https://img.shields.io/badge/AWS-Bedrock%20AgentCore-orange?logo=amazon-aws)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is.html)
 [![Strands Agents](https://img.shields.io/badge/Strands-Agents-purple)](https://github.com/strands-agents/strands-agents)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green)](https://modelcontextprotocol.io/)
+[![JWT](https://img.shields.io/badge/JWT-black?logo=JSON%20web%20tokens)](https://jwt.io/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)](https://www.anthropic.com/claude)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-AWS%20CDK-blue?logo=typescript&logoColor=white)](https://aws.amazon.com/cdk/)
