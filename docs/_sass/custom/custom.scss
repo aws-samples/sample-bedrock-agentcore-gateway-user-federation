@@ -121,9 +121,27 @@ a:hover {
   text-decoration: underline;
 }
 
+// Site header - ensure title is fully visible
+.site-header {
+  padding: 1rem 1rem 0.5rem 1rem;
+  min-height: auto;
+}
+
+.site-title {
+  padding-top: 0.5rem;
+  font-size: 1.1rem !important;
+  line-height: 1.3;
+  display: block;
+}
+
 // Navigation improvements
 .site-nav {
-  padding-top: 1rem;
+  padding-top: 0.5rem;
+}
+
+// Sidebar spacing
+.side-bar {
+  padding-top: 0;
 }
 
 .nav-list-link {
