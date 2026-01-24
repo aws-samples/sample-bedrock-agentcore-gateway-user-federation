@@ -1,18 +1,58 @@
+# Site settings
 title: Amazon Bedrock AgentCore Gateway User Federation
-description: Expose OAuth 2.0-secured APIs as MCP tools for AI agents while preserving user authentication context
+description: >-
+  Expose OAuth 2.0-secured APIs as MCP tools for AI agents while preserving
+  user authentication context using Amazon Bedrock AgentCore Gateway Interceptors.
+baseurl: "/sample-bedrock-agentcore-gateway-user-federation"
+url: "https://aws-samples.github.io"
+
+# Repository
+repository: aws-samples/sample-bedrock-agentcore-gateway-user-federation
+
+# Theme
 remote_theme: pages-themes/cayman@v0.2.0
+
+# Plugins
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
 
-# Navigation
-nav:
-  - title: Home
-    url: /
-  - title: Architecture
-    url: /ARCHITECTURE
-  - title: Setup
-    url: /SETUP
-  - title: Deployment
-    url: /DEPLOYMENT
-  - title: Security
-    url: /SECURITY
+# Relative links
+relative_links:
+  enabled: true
+  collections: true
+
+# Markdown processing
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Encoding
+encoding: UTF-8
+
+# Exclude from build
+exclude:
+  - architecture-diagram.drawio
+  - blog-secured-mcp-tools.md
+  - "*.drawio"
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+# SEO
+author: AWS Samples
+twitter:
+  card: summary
+social:
+  name: AWS Samples
+  links:
+    - https://github.com/aws-samples

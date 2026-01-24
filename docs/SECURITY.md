@@ -1,3 +1,10 @@
+---
+layout: default
+title: Security
+nav_order: 5
+description: "Security considerations and best practices for the AgentCore Gateway User Federation sample"
+---
+
 # Security Guidelines
 
 This is an educational project demonstrating cloud-native security patterns.

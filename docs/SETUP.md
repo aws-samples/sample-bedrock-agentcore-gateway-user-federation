@@ -1,3 +1,10 @@
+---
+layout: default
+title: Setup
+nav_order: 3
+description: "Local development setup guide for the AgentCore Gateway User Federation sample"
+---
+
 # Setup Guide
 
 Get the three-tier chat application running locally in minutes.

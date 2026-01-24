@@ -1,3 +1,10 @@
+---
+layout: default
+title: Deployment
+nav_order: 4
+description: "AWS deployment instructions for the AgentCore Gateway User Federation sample"
+---
+
 # Deployment Guide
 
 Instructions for deploying the three-tier chat application to AWS.

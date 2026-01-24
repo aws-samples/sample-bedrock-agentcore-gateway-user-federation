@@ -1,3 +1,10 @@
+---
+layout: default
+title: Architecture
+nav_order: 2
+description: "System architecture and component overview for the AgentCore Gateway User Federation sample"
+---
+
 # Architecture Overview
 
 ## Deployment Architecture
